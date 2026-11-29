@@ -66,7 +66,7 @@ Judul seri (per basa):
 - [x] 2026-10-26 — Nyusun jadwal kagiatan organisasi anu teu bentrok (dipedalkeun)
 - [x] 2026-11-09 — Nyieun laporan kegiatan anu cukup hiji halaman (dipedalkeun)
 - [x] 2026-11-02 — Ngokolakeun surat asup jeung kaluar: buku register, disposisi, jeung arsip
-- [ ] Nyieun pituduh tugas pikeun relawan anyar
+- [x] 2026-11-30 — Nyieun pituduh tugas pikeun relawan anyar
 - [x] 2026-10-02 — nyatet keuangan
 - [x] 2026-10-05 — grup obrolan organisasi
 
