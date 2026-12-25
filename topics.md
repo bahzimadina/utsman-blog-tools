@@ -51,7 +51,7 @@ Judul seri (per basa):
 - [x] 2026-11-05 — Bagian 5
 - [x] 2026-11-12 — Bagian 6 (otomasi terjadwal)
 - [x] 2026-11-26 — Bagian 7 (mengatur akses & kaamanan)
-- [ ] Bagian 8
+- [x] 2026-12-24 — Bagian 8
 - [ ] Bagian 9
 - [ ] Bagian 10
 
@@ -79,7 +79,7 @@ Judul seri (per basa):
 - [x] 2026-11-03 — Ngarapihkeun surélék anu numpuk
 - [x] 2026-11-10 — Nyiapkeun bahan presentasi dina sajam (dipedalkeun)
 - [x] 2026-11-24 — Nyarita di hareupeun jalma: latihan tanpa ribet
-- [ ] Nginpokeun hasil pagawéan ka atasan sacara ringkas
+- [x] 2026-12-25 — Nginpokeun hasil pagawéan ka atasan sacara ringkas
 - [ ] Ngawasaan alat anu tos aya sateuacan néangan anu énggal
 - [ ] Nyieun ringkesan bacaan anu panjang
 
@@ -87,7 +87,7 @@ Judul seri (per basa):
 
 - [x] 2026-10-05 — seri Bagian 1 (téhnologi)
 - [x] 2026-10-28 — Naha asisten peryogi sababaraha modél (LLM) anu béda (dipedalkeun)
-- [ ] Peran MCP: nyambungkeun asisten jeung aplikasi pagawéan
+- [x] 2026-12-23 — Peran MCP: nyambungkeun asisten jeung aplikasi pagawéan
 - [ ] Narékahan pagawéan rutin nganggo otomasi kajadwalan
 - [ ] Naha asisten leuwih saé dijalankeun di server sorangan
 - [x] 2026-11-04 — Kumaha carana mariksa hasil pagawéan asisten (verifikasi, ulah pékpercaya)
@@ -105,6 +105,7 @@ Judul seri (per basa):
 - [x] 2026-11-06 — Nyusun bahan pelatihan dina basa sapopoé
 - [x] 2026-11-13 — Nyiapkeun laporan pikeun donatur atanapi mitra
 - [x] 2026-11-27 — Nulis talatah singket anu jelas tur karaos manusa (sanes siga mesin)
+- [x] 2026-12-25 — Tips milih kalimah pamuka jeung panutup dina surat resmi
 
 ## Saptu — Studi Kasus & Tips Praktis
 
@@ -118,6 +119,7 @@ Judul seri (per basa):
 - [x] 2026-11-14 — Studi kasus: serah terima pagawean antar-pangurus sangkan taya nu leungit
 - [x] 2026-11-21 — Tips praktis: ngatur tugas rutin mingguan sangkan taya nu kaliwat
 - [x] 2026-11-28 — Studi kasus: ngagunakeun asisten AI pikeun ngatur inventaris barang masjid
+- [x] 2026-12-26 — Tips praktis: nyusun laporan bulanan sacara otomatis tina catetan harian
 
 ## Minggu — Ringkesan / Tanya-Jawab
 
