@@ -80,7 +80,7 @@ Judul seri (per basa):
 - [x] 2026-11-10 — Nyiapkeun bahan presentasi dina sajam (dipedalkeun)
 - [x] 2026-11-24 — Nyarita di hareupeun jalma: latihan tanpa ribet
 - [x] 2026-12-25 — Nginpokeun hasil pagawéan ka atasan sacara ringkas
-- [ ] Ngawasaan alat anu tos aya sateuacan néangan anu énggal
+- [x] 2026-12-29 — Ngawasaan alat anu tos aya sateuacan néangan anu énggal
 - [ ] Nyieun ringkesan bacaan anu panjang
 
 ## Rebo — Téknologi & Asisten AI
@@ -131,3 +131,4 @@ Judul seri (per basa):
 - [x] 2026-11-15 — Rangkuman minggu: genep tulisan pekan ieu jeung hiji benang beureum (nu maca)
 - [x] 2026-11-22 — Rangkuman minggu ieu: rutinitas leutik anu ngaringankeun pagawéan
 - [x] 2026-11-29 — Rangkuman minggu ieu: opat kaparigelan praktis (nyarita, ngajaga data, nulis talatah, inventaris)
+- [x] 2026-12-27 — Rangkuman minggu ieu: MCP, verifikasi agén, surat resmi, jeung laporan otomatis
