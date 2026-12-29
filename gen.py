@@ -18,10 +18,10 @@ from html.parser import HTMLParser
 import markdown
 import yaml
 
-SITE = "https://utsman.works"
+SITE = "https://utsman.id"
 DEFAULT_REPO = "/home/ubuntu/utsman-blog/repo"
 DEFAULT_OUT = "/home/ubuntu/utsman-blog/out"
-CSS_VER = "20261005-6"
+CSS_VER = "20261229"
 
 # ---------------------------------------------------------------- panyaring HTML
 
@@ -229,7 +229,7 @@ HEADER = """<a class="skip" href="#main" data-blog="skip">{skip}</a>
 
 FOOTER = """<footer class="site-footer">
   <div class="wrap">
-    <p>© 2026 Utsman · utsman.works</p>
+    <p>© 2026 Utsman · utsman.id</p>
     <div class="foot-links">
       <a href="/" data-blog="home">{home}</a>
       <a href="/blog/" data-blog="navblog">{blog}</a>
@@ -246,21 +246,21 @@ FOOTER = """<footer class="site-footer">
 CSS = """/* Blog utsman.works — nambihan gaya di luhur /css/style.css */
 .blog-hero { padding: 56px 0 8px; }
 .blog-hero h1 { margin-bottom: 10px; }
-.blog-hero p { color: var(--muted); font-size: 17.5px; max-width: 38em; margin: 0; }
+.blog-hero p { color: var(--ink-2); font-size: 17.5px; max-width: 38em; margin: 0; }
 .blog-list { padding: 34px 0 72px; }
 .post-card {
-  display: block; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius-lg);
-  padding: 26px 28px; box-shadow: var(--shadow-sm); margin-bottom: 18px;
+  display: block; background: var(--paper); border: 1px solid var(--line); border-radius: var(--r-lg);
+  padding: 26px 28px; box-shadow: var(--shadow); margin-bottom: 18px;
   transition: transform .18s ease, box-shadow .18s ease;
 }
-.post-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); }
+.post-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-lift); }
 .post-card h2 { font-size: clamp(22px, 2.6vw, 28px); margin: 0 0 8px; }
-.post-card p { margin: 0 0 14px; color: var(--muted); }
-.post-meta { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; font-size: 14px; color: var(--muted); }
+.post-card p { margin: 0 0 14px; color: var(--ink-2); }
+.post-meta { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; font-size: 14px; color: var(--ink-2); }
 .badge { font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase;
-  background: var(--gold-wash); color: var(--gold); border: 1px solid #efe2c2; border-radius: 999px; padding: 4px 10px; }
+  background: var(--wash); color: var(--gold); border: 1px solid #efe2c2; border-radius: 999px; padding: 4px 10px; }
 .tagset { display: flex; flex-wrap: wrap; gap: 8px; }
-.tag { font-size: 13px; color: var(--ink-soft); border: 1px solid var(--line); background: var(--cream);
+.tag { font-size: 13px; color: var(--ink-2); border: 1px solid var(--line); background: var(--cream);
   border-radius: 999px; padding: 3px 10px; }
 .nav .is-here { color: var(--ink); font-weight: 650; }
 
@@ -270,20 +270,20 @@ CSS = """/* Blog utsman.works — nambihan gaya di luhur /css/style.css */
 .post-body { max-width: 42em; font-size: 17.5px; }
 .post-body h2 { margin: 40px 0 12px; font-size: clamp(22px, 2.6vw, 28px); }
 .post-body h3 { margin: 30px 0 10px; font-size: 20px; }
-.post-body p, .post-body li { color: var(--ink-soft); }
+.post-body p, .post-body li { color: var(--ink-2); }
 .post-body ul, .post-body ol { padding-left: 24px; }
 .post-body li { margin-bottom: 8px; }
 .post-body blockquote {
   margin: 22px 0; padding: 12px 20px; border-left: 3px solid var(--gold-soft);
   background: #fff; border-radius: 0 12px 12px 0; color: var(--ink); font-style: italic;
 }
-.post-body code { background: var(--gold-wash); border-radius: 6px; padding: 2px 6px; font-size: 15px; }
+.post-body code { background: var(--wash); border-radius: 6px; padding: 2px 6px; font-size: 15px; }
 .post-body pre { background: #101c33; color: #eef1f7; padding: 18px 20px; border-radius: 14px; overflow-x: auto; }
 .post-body pre code { background: none; color: inherit; padding: 0; }
-.post-body img { border-radius: 14px; box-shadow: var(--shadow-sm); margin: 8px 0; }
+.post-body img { border-radius: 14px; box-shadow: var(--shadow); margin: 8px 0; }
 .post-body table { width: 100%; border-collapse: collapse; margin: 18px 0; font-size: 16px; }
 .post-body th, .post-body td { border: 1px solid var(--line); padding: 10px 12px; text-align: left; }
-.post-body th { background: var(--gold-wash); }
+.post-body th { background: var(--wash); }
 .post-body a { color: var(--gold); border-bottom: 1px solid var(--gold-soft); }
 .post-foot { max-width: 42em; margin-top: 44px; padding-top: 24px; border-top: 1px solid var(--line); }
 .post-nav { display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; margin-top: 18px; font-size: 15.5px; }
@@ -294,8 +294,8 @@ CSS = """/* Blog utsman.works — nambihan gaya di luhur /css/style.css */
 .page-btn {
   display: inline-flex; align-items: center; justify-content: center;
   min-width: 40px; height: 40px; padding: 0 14px; border-radius: 999px;
-  border: 1px solid var(--line); background: #fff; color: var(--ink-soft);
-  font-size: 15px; font-weight: 600; box-shadow: var(--shadow-sm);
+  border: 1px solid var(--line); background: #fff; color: var(--ink-2);
+  font-size: 15px; font-weight: 600; box-shadow: var(--shadow);
 }
 .page-btn:hover { color: var(--ink); transform: translateY(-1px); }
 .page-btn.is-on { background: var(--ink); border-color: var(--ink); color: #fff; }
@@ -303,15 +303,15 @@ CSS = """/* Blog utsman.works — nambihan gaya di luhur /css/style.css */
 
 /* seri */
 .badge-seri { background: var(--ink); color: var(--gold-soft); border-color: var(--ink); }
-.seri-box { background: #fff; border: 1px solid var(--line); border-radius: var(--radius-lg);
-  padding: 20px 22px; margin-bottom: 26px; box-shadow: var(--shadow-sm); }
+.seri-box { background: #fff; border: 1px solid var(--line); border-radius: var(--r-lg);
+  padding: 20px 22px; margin-bottom: 26px; box-shadow: var(--shadow); }
 .seri-box h2 { font-size: 17px; margin: 0 0 12px; }
 .seri-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
 .seri-item { display: flex; flex-direction: column; gap: 2px; padding: 12px 14px; border: 1px solid var(--line);
   border-radius: 12px; background: var(--cream); font-size: 15px; }
-.seri-item span { color: var(--muted); font-size: 13.5px; }
+.seri-item span { color: var(--ink-2); font-size: 13.5px; }
 .seri-bar { margin: 16px 0 0; display: flex; flex-wrap: wrap; gap: 10px 18px; align-items: center;
-  padding: 12px 16px; background: var(--gold-wash); border: 1px solid #efe2c2; border-radius: 14px; font-size: 15px; }
+  padding: 12px 16px; background: var(--wash); border: 1px solid #efe2c2; border-radius: 14px; font-size: 15px; }
 .seri-nav { display: flex; flex-wrap: wrap; gap: 14px; }
 """
 
@@ -440,7 +440,7 @@ def kaca(judul, deskripsi, kanonik, eusi, ui, lang="id", ld=None, tambahan="", a
 <meta name="twitter:image" content="{SITE}/assets/og-image.png">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/css/style.css?v={CSS_VER}">
-<link rel="stylesheet" href="/blog/blog.css?v=3">
+<link rel="stylesheet" href="/blog/blog.css?v=4">
 {jam}{alt}
 {tambahan}
 </head>
@@ -786,6 +786,14 @@ def main():
     hasil["sitemap.xml"] = sitemap(kunci_url, grup_basa)
     hasil["blog.css"] = CSS
     hasil["blog.js"] = JS
+    hasil["robots.txt"] = (
+        "User-agent: *\nAllow: /\n\n"
+        "User-agent: GPTBot\nAllow: /\n\n"
+        "User-agent: ClaudeBot\nAllow: /\n\n"
+        "User-agent: PerplexityBot\nAllow: /\n\n"
+        "User-agent: Google-Extended\nAllow: /\n\n"
+        f"Sitemap: {SITE}/blog/sitemap.xml\n"
+    )
 
     sidik = hashlib.sha256(json.dumps({k: v for k, v in sorted(hasil.items())}).encode()).hexdigest()
     berkas_sidik = os.path.join(a.out, ".build-hash")
