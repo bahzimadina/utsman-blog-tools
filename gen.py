@@ -399,14 +399,18 @@ def jalur(url):
 def kaca(judul, deskripsi, kanonik, eusi, ui, lang="id", ld=None, tambahan="", alts=None):
     ld = ld or {}
     alts = alts or {}
-    jam = f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>' if ld else ""
+    # Support multiple JSON-LD blocks (dict or list)
+    if isinstance(ld, list):
+        jam = "".join(f'<script type="application/ld+json">{json.dumps(b, ensure_ascii=False)}</script>' for b in ld)
+    else:
+        jam = f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>' if ld else ""
     # hreflang: unggal basa + x-default ka basa Indonésia
     alt = "".join(f'\n<link rel="alternate" hreflang="{l}" href="{SITE}{alts[l]}">'
                   for l in BASA_URUT if l in alts and l != lang)
     alt += f'\n<link rel="alternate" hreflang="{lang}" href="{kanonik}">'
     if "id" in alts:
         alt += f'\n<link rel="alternate" hreflang="x-default" href="{SITE}{alts["id"]}">'
-    og_type = "article" if ld.get("@type") == "BlogPosting" else "website"
+    og_type = "article" if (ld.get("@type") == "BlogPosting" if isinstance(ld, dict) else any(b.get("@type") == "BlogPosting" for b in ld if isinstance(ld, list))) else "website"
     return f"""<!DOCTYPE html>
 <html lang="{lang}">
 <head>
@@ -618,8 +622,9 @@ def halaman_tulisan(p, prev_p, next_p, lain, seri, ui):
   </article>"""
     ld = {"@context": "https://schema.org", "@type": "BlogPosting", "headline": p["judul"],
           "description": p["ringkas"], "datePublished": p["tanggal"].strftime("%Y-%m-%d"),
+          "dateModified": p["tanggal"].strftime("%Y-%m-%d"),
           "inLanguage": p["lang"], "mainEntityOfPage": f"{SITE}/blog/{p['slug']}/",
-          "author": {"@type": "Organization", "name": "Utsman", "url": SITE},
+          "author": {"@type": "Person", "name": "Utsman", "url": SITE},
           "publisher": {"@type": "Organization", "name": "Utsman",
                         "logo": {"@type": "ImageObject", "url": f"{SITE}/assets/favicon.svg"}},
           "image": p["cover"] or f"{SITE}/assets/og-image.png"}
@@ -628,8 +633,15 @@ def halaman_tulisan(p, prev_p, next_p, lain, seri, ui):
     if seri and seri.get("slug"):
         ld["isPartOf"] = {"@type": "CreativeWorkSeries", "name": seri.get("judul") or seri["slug"],
                           "url": f"{SITE}{url_seri(p['lang'], seri['slug'])}"}
+    # BreadcrumbList schema
+    breadcrumb = {"@context": "https://schema.org", "@type": "BreadcrumbList",
+                  "itemListElement": [
+                      {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE},
+                      {"@type": "ListItem", "position": 2, "name": "Blog", "item": f"{SITE}/blog/"},
+                      {"@type": "ListItem", "position": 3, "name": p["judul"], "item": f"{SITE}/blog/{p['slug']}/"}
+                  ]}
     return kaca(f"{p['judul']} — Blog Utsman", p["ringkas"], f"{SITE}/blog/{p['slug']}/", isi, ui,
-                lang=p["lang"], ld=ld, alts=alts)
+                lang=p["lang"], ld=[ld, breadcrumb], alts=alts)
 
 
 def halaman_seri(slug, judul, bagian, lang, ui, halaman=1):
