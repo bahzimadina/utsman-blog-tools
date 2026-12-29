@@ -88,7 +88,7 @@ Judul seri (per basa):
 - [x] 2026-10-05 — seri Bagian 1 (téhnologi)
 - [x] 2026-10-28 — Naha asisten peryogi sababaraha modél (LLM) anu béda (dipedalkeun)
 - [x] 2026-12-23 — Peran MCP: nyambungkeun asisten jeung aplikasi pagawéan
-- [ ] Narékahan pagawéan rutin nganggo otomasi kajadwalan
+- [x] 2026-12-30 — Narékahan pagawéan rutin nganggo otomasi kajadwalan
 - [ ] Naha asisten leuwih saé dijalankeun di server sorangan
 - [x] 2026-11-04 — Kumaha carana mariksa hasil pagawéan asisten (verifikasi, ulah pékpercaya)
 - [x] 2026-10-07 — Nyerat paréntah anu jelas (jeung anu sok gagal)
