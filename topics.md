@@ -52,7 +52,7 @@ Judul seri (per basa):
 - [x] 2026-11-12 — Bagian 6 (otomasi terjadwal)
 - [x] 2026-11-26 — Bagian 7 (mengatur akses & kaamanan)
 - [x] 2026-12-24 — Bagian 8
-- [ ] Bagian 9
+- [x] 2026-12-31 — Bagian 9
 - [ ] Bagian 10
 
 ---
